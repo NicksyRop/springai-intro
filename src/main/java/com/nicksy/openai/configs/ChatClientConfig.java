@@ -42,7 +42,7 @@ public class ChatClientConfig {
 //                                        to improve productivity of customer support team
 //                                       """)
           //      .defaultUser("How can you help me?") //this will be the default user prompt if not message is passed in the controller in user(message)
-                .defaultSystem(systemPromptTemplate)
+              //  .defaultSystem(systemPromptTemplate)
                 .defaultAdvisors(List.of(new SimpleLoggerAdvisor(), new TokenUsageAdvisor()))
                 .defaultOptions(ollamaChatOptions)
                 .build();
